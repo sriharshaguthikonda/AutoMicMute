@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/AutoMicMute",
+    "generatedAt":  "2026-06-01T06:03:45.1163850Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  72803,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "062cfc586e4412f60cc1994169cef2d51d636d4e",
+                     "path":  ".repo-intel/branches/remote-origin/master__062cfc586e44/repo-map-full.json",
+                     "bytes":  69525
+                 }
+             ]
+}
